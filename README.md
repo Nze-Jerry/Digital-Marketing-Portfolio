@@ -1,34 +1,37 @@
-# Digital Marketing Campaign Analytics — Synthetic Case Study
+# Vantage Data Media | Website design and digital marketing
 
-**Campaign reporting | Excel / Power BI | SQL | Performance marketing KPIs**
+I’m Jerry Patrick. I designed and built [Vantage Data Media](https://vantagedatamedia.com/) to help business owners find a marketing service that fits their industry and get in touch about their goals.
 
-A fictional 30-day campaign reporting exercise across search and social channels, with four campaign types and 120 daily campaign records. Designed to explore performance measurement and budget-efficiency questions without disclosing real client data.
+[Visit the website](https://vantagedatamedia.com/) · [Explore the services](https://vantagedatamedia.com/lead-generation-services/) · [View the WhatsApp catalogue](https://wa.me/c/971543414698)
 
-## Reference KPIs
-| Metric | Synthetic result |
-| --- | ---: |
-| Impressions | 247,602 |
-| Clicks | 7,014 |
-| Conversions | 562 |
-| Spend (fictional currency units) | 5,601.19 |
-| Attributed revenue (fictional currency units) | 21,528.15 |
-| CTR | 2.83% |
-| CPC | 0.8 |
-| Conversion rate | 8.01% |
-| CPA | 9.97 |
-| ROAS | 3.84x |
+## Website walkthrough
 
-## Project files
-- [Synthetic campaign data](data/synthetic_campaigns.csv)
-- [SQL schema](sql/schema.sql) and [queries](sql/analysis.sql)
-- [Reference results](analysis/reference-results.md)
-- [Excel / Power BI dashboard build guide](docs/dashboard-spec.md)
+A property agent wants enquiries from buyers and sellers. A cleaning company wants booking requests. I organised the site around those different needs so visitors can start with their own business.
 
-## Business questions
-Which campaigns attract clicks, convert efficiently and generate stronger attributed revenue relative to spend? How do trends evolve over the reporting period? Use ratios of totals rather than averages of daily ratios.
+1. **Find an industry.** The homepage introduces real estate, home services, beauty and wellness, events, education and e-commerce.
+2. **Choose a goal.** The services page connects each industry to a specific action, such as requesting a quote, registering for a course or booking an appointment.
+3. **Make an enquiry.** The “Get Leads Now” buttons give visitors a next step alongside each service.
 
-## Limitations
-All records are generated, not actual Google Ads, Meta Ads or client results. Attributed revenue is synthetic; ROAS is not profit and cannot establish incremental impact. No personal identifiers or real campaign accounts are included. SELECT queries were checked using SQLite-compatible syntax; MySQL and dashboard applications have not been tested. The dashboard guide is a specification, not a completed workbook or PBIX file.
+## Services I offer
 
-**Jerry Patrick | Data Analyst & Digital Marketing Professional**
-[GitHub portfolio](https://github.com/Nze-Jerry)
+| Service | What I can deliver |
+| --- | --- |
+| Website design | WordPress and Elementor websites, service pages and landing pages with clear enquiry options |
+| Facebook and Instagram Ads | Audience targeting, ad copy, creative planning and lead forms in Meta Ads Manager |
+| Google Ads | Search campaigns, keyword selection and ad copy matched to the landing page |
+| Email marketing | Mailchimp signup forms, audience segments, welcome emails and follow-up sequences |
+| Social media management | Content calendars, branded posts and publishing schedules |
+| Local search and WhatsApp Business | Google Business Profile setup, on-page SEO, service catalogues and quick replies |
+
+## How I would plan a campaign for a cleaning company
+
+**Goal** — Help a homeowner request a cleaning quote.
+
+- **Search ad** — Match a local search for move-out cleaning with a page about that specific service.
+- **Facebook and Instagram** — Show what the cleaning package covers and invite the homeowner to request a quote.
+- **Landing page** — Ask for the area, property size, preferred date and contact method.
+- **Follow-up** — Confirm the request through the customer’s preferred channel. Send promotional emails only to people who opt in.
+
+I would track quote requests and confirmed bookings separately to see how many enquiries turn into paid work.
+
+[More work by Jerry Patrick](https://github.com/Nze-Jerry)
